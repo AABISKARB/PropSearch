@@ -1,0 +1,68 @@
+INFO:     Started server process [864895]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:34868 - "POST /listings HTTP/1.1" 201 Created
+INFO:     127.0.0.1:39036 - "OPTIONS /listings/upload-image HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39036 - "POST /listings/upload-image HTTP/1.1" 201 Created
+INFO:     127.0.0.1:39048 - "GET /uploads/465188b6f5d8495e98c2db636d44be0a.png HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39036 - "OPTIONS /listings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39056 - "POST /listings HTTP/1.1" 201 Created
+INFO:     127.0.0.1:39056 - "OPTIONS /listings/73a93894-5dae-42dd-9739-720574eccbd8 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39036 - "GET /listings/73a93894-5dae-42dd-9739-720574eccbd8 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45310 - "OPTIONS /listings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45318 - "GET /listings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45326 - "GET /uploads/99d7cb648d9042d39d03cfb4efd15892.png HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:45332 - "GET /uploads/1ed99a55c8344d07835a164e1d729ad9.png HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:45336 - "GET /uploads/63762b34d7d3405d9428761f6eb1355e.png HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:36296 - "OPTIONS /listings?cursor=MjAyNi0wMy0yOVQxNTozNTo0MC4zODcwNDYrMDA6MDB8MmVkMjQ4ZDgtMjRjMy00NjY3LWJhMDMtMWIyOTBiYTk5ZDVi HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36298 - "GET /listings?cursor=MjAyNi0wMy0yOVQxNTozNTo0MC4zODcwNDYrMDA6MDB8MmVkMjQ4ZDgtMjRjMy00NjY3LWJhMDMtMWIyOTBiYTk5ZDVi HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36312 - "GET /uploads/c1f8f91b7c1a4e5fab7b0ef4d4a5235b.png HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:42032 - "GET /listings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42034 - "GET /uploads/465188b6f5d8495e98c2db636d44be0a.png HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:42034 - "GET /uploads/63762b34d7d3405d9428761f6eb1355e.png HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:42034 - "GET /uploads/1ed99a55c8344d07835a164e1d729ad9.png HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:42034 - "GET /uploads/99d7cb648d9042d39d03cfb4efd15892.png HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:39090 - "GET /listings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39106 - "GET /uploads/465188b6f5d8495e98c2db636d44be0a.png HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:34652 - "GET /listings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34660 - "GET /uploads/465188b6f5d8495e98c2db636d44be0a.png HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:45496 - "GET /listings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59954 - "GET /listings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59962 - "GET /uploads/465188b6f5d8495e98c2db636d44be0a.png HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:38002 - "GET /listings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35622 - "OPTIONS /listings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35628 - "GET /listings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34078 - "GET /listings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44414 - "GET /listings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44030 - "GET /listings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44030 - "GET /listings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52974 - "GET /listings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40716 - "GET /listings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49762 - "GET /listings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35508 - "OPTIONS /listings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35518 - "GET /listings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55118 - "OPTIONS /listings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55126 - "GET /listings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40888 - "GET /listings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46264 - "GET /listings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49524 - "OPTIONS /listings?property_type=house HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49540 - "GET /listings?property_type=house HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49540 - "OPTIONS /listings?property_type=unit HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49524 - "GET /listings?property_type=unit HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49524 - "OPTIONS /listings?property_type=townhouse HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49540 - "GET /listings?property_type=townhouse HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49540 - "OPTIONS /listings?property_type=land HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49524 - "GET /listings?property_type=land HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37528 - "GET /listings?property_type=unit HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58042 - "GET /listings?property_type=house HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58058 - "GET /uploads/63762b34d7d3405d9428761f6eb1355e.png HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58056 - "GET /uploads/465188b6f5d8495e98c2db636d44be0a.png HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58068 - "GET /uploads/99d7cb648d9042d39d03cfb4efd15892.png HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58062 - "GET /uploads/1ed99a55c8344d07835a164e1d729ad9.png HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58084 - "OPTIONS /listings/73a93894-5dae-42dd-9739-720574eccbd8 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58098 - "GET /listings/73a93894-5dae-42dd-9739-720574eccbd8 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48604 - "GET /listings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40464 - "OPTIONS /listings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40476 - "GET /listings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43210 - "GET /listings HTTP/1.1" 200 OK

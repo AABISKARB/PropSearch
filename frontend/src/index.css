@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  /* 10% Accent (Action & Energy): Vibrant Coral */
+  --color-primary-50: #fcf4f4;
+  --color-primary-100: #f8e8e8;
+  --color-primary-200: #f2d1d1;
+  --color-primary-300: #eababa;
+  --color-primary-400: #e4a3a3;
+  --color-primary-500: #DE8E8E;
+  --color-primary-600: #c88080;
+  --color-primary-700: #b27272;
+  --color-primary-800: #9b6363;
+  --color-primary-900: #855555;
+  --color-primary-950: #6f4747;
+
+  /* 60% Dominant & 30% Secondary (Inverted Slate for Light Mode) */
+  --color-slate-950: #F7F9F9; /* 60% Dominant Background: Off-white */
+  --color-slate-900: #FFFFFF; /* Bright White for Cards/Surfaces */
+  --color-slate-800: #E6E9ED; /* Light Gray for borders and secondary bg */
+  --color-slate-700: #D1D5DB; /* Slightly darker gray for hover states */
+  --color-slate-600: #9CA3AF; /* Muted gray for disabled states */
+  --color-slate-500: #4A90E2; /* 30% Secondary: Sky Blue for icons/subtext */
+  --color-slate-400: #2F2F2F; /* Dark Charcoal for body text */
+  --color-slate-300: #1A202C; /* Darker charcoal */
+  --color-slate-200: #0D2A4A; /* 30% Secondary: Navy Blue */
+  --color-slate-100: #0D2A4A; /* 30% Secondary: Navy Blue for Headers */
+  --color-slate-50:  #081a2e; /* Darkest Navy for strong emphasis */
+}
+
+:root {
+  font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light;
+  color: #2F2F2F;
+  background-color: #F7F9F9;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-content: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+@utility scrollbar-hide {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+  &::-webkit-scrollbar {
+    display: none; /* Chrome, Safari and Opera */
+  }
+}
+
+#root {
+  width: 100%;
+}
+
+@layer base {
+  body {
+    @apply bg-slate-950 text-slate-50;
+  }
+}

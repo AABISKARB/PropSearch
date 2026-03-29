@@ -1,0 +1,22 @@
+Metadata-Version: 2.4
+Name: propsearch-backend
+Version: 0.1.0
+Summary: Real-Estate Listing Search Platform Backend
+Author: PropSearch Team
+Requires-Dist: fastapi
+Requires-Dist: uvicorn[standard]
+Requires-Dist: sqlalchemy[asyncio]
+Requires-Dist: alembic
+Requires-Dist: asyncpg
+Requires-Dist: pydantic
+Requires-Dist: pydantic-settings
+Requires-Dist: pyjwt
+Requires-Dist: passlib[bcrypt]
+Requires-Dist: python-multipart
+Requires-Dist: httpx
+Requires-Dist: faker
+Provides-Extra: dev
+Requires-Dist: pytest; extra == "dev"
+Requires-Dist: pytest-asyncio; extra == "dev"
+Requires-Dist: httpx; extra == "dev"
+Requires-Dist: aiosqlite; extra == "dev"

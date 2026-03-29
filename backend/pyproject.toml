@@ -1,0 +1,33 @@
+[project]
+name = "propsearch-backend"
+version = "0.1.0"
+description = "Real-Estate Listing Search Platform Backend"
+authors = [{name = "PropSearch Team"}]
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+    "sqlalchemy[asyncio]",
+    "alembic",
+    "asyncpg",
+    "pydantic",
+    "pydantic-settings",
+    "pyjwt",
+    "passlib[bcrypt]",
+    "python-multipart",
+    "httpx",
+    "faker"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "pytest-asyncio",
+    "httpx",
+    "aiosqlite"
+]
+
+[tool.setuptools]
+packages = ["app"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"

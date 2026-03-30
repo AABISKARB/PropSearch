@@ -1,4 +1,4 @@
-# PropSearch 🇳🇵
+# PropSearch
 
 [![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat&logo=fastapi)](https://fastapi.tiangolo.com/)
 [![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react)](https://reactjs.org/)
@@ -8,9 +8,9 @@ PropSearch is a premium real-estate platform engineered for the Nepalese market.
 
 ---
 
-## 🏗️ Architectural Excellence
+## Architectural Excellence
 
-This project follows senior engineering best practices with a focus on **Separation of Concerns**, **Scalability**, and **Maintainability**:
+This project follows engineering best practices with a focus on **Separation of Concerns**, **Scalability**, and **Maintainability**:
 
 -   **Controller/Router Layer**: Thin routers handling only HTTP serialization and authentication.
 -   **Service Layer**: All business logic, authorization checks, and data orchestration reside here.
@@ -63,7 +63,7 @@ pytest tests/test_listings.py
 
 ---
 
-## 📖 API Reference (Production Examples)
+## API Reference (Production Examples)
 
 **Search Properties by District:**
 ```bash
@@ -79,7 +79,7 @@ curl "http://localhost:8000/listings?keyword=apartment+in+lalitpur"
 ```bash
 curl -X POST http://localhost:8000/auth/token \
   -H "Content-Type: application/json" \
-  -d '{"email": "aabiskar98@gmail.com", "password": "Venue@9821"}'
+  -d '{"email": "aabiskar98@gmail.com", "password": "Password@1234"}'
 ```
 
 ---

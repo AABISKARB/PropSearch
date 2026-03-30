@@ -1,4 +1,5 @@
 import asyncio
+import uuid
 import pytest
 from httpx import AsyncClient, ASGITransport
 from sqlalchemy import text, NullPool
@@ -7,10 +8,12 @@ from typing import AsyncGenerator
 
 from app.main import app
 from app.db.session import get_db
-from app.db.models import Base
+from app.db.models import Base, Agent
+from app.auth.schemas import TokenPayload
+from app.dependencies import get_current_user
+from app.config import settings
 
-# Senior-level: Use the real DB engine for high-fidelity testing
-TEST_DATABASE_URL = "postgresql+asyncpg://postgres:postgres@localhost:5432/propsearch_test"
+TEST_DATABASE_URL = settings.TEST_DATABASE_URL
 
 @pytest.fixture(scope="session")
 def event_loop():
@@ -78,3 +81,25 @@ async def client(db_session) -> AsyncGenerator[AsyncClient, None]:
     async with AsyncClient(transport=ASGITransport(app=app), base_url="http://test") as ac:
         yield ac
     app.dependency_overrides.clear()
+
+@pytest.fixture
+async def test_agent(db_session: AsyncSession) -> Agent:
+    agent = Agent(
+        name="Test Agent",
+        email=f"test_{uuid.uuid4().hex}@propsearch.com",
+        agency_name="Test Agency",
+        hashed_password="notneededfortest"
+    )
+    db_session.add(agent)
+    await db_session.commit()
+    await db_session.refresh(agent)
+    return agent
+
+@pytest.fixture
+async def auth_client(client: AsyncClient, test_agent: Agent) -> AsyncGenerator[AsyncClient, None]:
+    async def override_get_current_user():
+        return TokenPayload(sub=test_agent.id, is_admin=False, exp=9999999999)
+
+    app.dependency_overrides[get_current_user] = override_get_current_user
+    yield client
+    # Dependency overrides are cleared by the base client fixture's cleanup
